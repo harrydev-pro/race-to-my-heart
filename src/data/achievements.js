@@ -1,0 +1,15 @@
+export const ACHIEVEMENTS = [
+  { id: 'ach_first_heart', name: 'First Heartbeat', desc: 'Collect your first heart.', icon: '💗' },
+  { id: 'ach_100', name: 'Heart Collector', desc: 'Collect 100 hearts in total.', icon: '💞' },
+  { id: 'ach_500', name: 'Heart Hoarder', desc: 'Collect 500 hearts in total.', icon: '💖' },
+  { id: 'ach_1500', name: 'Full of Love', desc: 'Collect 1500 hearts in total.', icon: '💘' },
+  { id: 'ach_golden', name: 'Pure Gold', desc: 'Collect a golden heart.', icon: '💛' },
+  { id: 'ach_flawless', name: 'Graceful', desc: 'Finish a story level without stumbling.', icon: '🦋' },
+  { id: 'ach_ch1', name: 'The Beginning of Us', desc: 'Complete Chapter 1.', icon: '🌹' },
+  { id: 'ach_ch2', name: 'Closer to You', desc: 'Complete Chapter 2.', icon: '🌸' },
+  { id: 'ach_ch3', name: 'Under the Stars', desc: 'Complete Chapter 3.', icon: '🌙' },
+  { id: 'ach_ch4', name: 'Forever Begins', desc: 'Complete Chapter 4.', icon: '🏰' },
+  { id: 'ach_all_missions', name: 'Every Mission, Every Heart', desc: 'Complete all 20 story missions.', icon: '👑' },
+  { id: 'ach_endless_1000', name: 'Marathon of Love', desc: 'Run 1000 m in Endless Love Run.', icon: '🏃🏾‍♀️' },
+  { id: 'ach_hunt_50', name: 'Heart Hunter', desc: 'Collect 50 hearts in one Heart Hunt.', icon: '⏱️' },
+]
